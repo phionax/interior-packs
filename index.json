@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "g-demo",
+      "title": "双翼小宅 · 合成样包",
+      "schemaVersion": 1,
+      "revision": 1,
+      "bytes": 109075,
+      "sha256": "0416dd4d1ce0da0ed543460449bbde82f007ddeccce620bb353cffd2ebb8e1c4"
+    }
+  ]
+}
