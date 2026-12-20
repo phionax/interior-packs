@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "entries": [
     {
       "id": "g-demo",
@@ -8,6 +8,14 @@
       "revision": 1,
       "bytes": 109075,
       "sha256": "0416dd4d1ce0da0ed543460449bbde82f007ddeccce620bb353cffd2ebb8e1c4"
+    },
+    {
+      "id": "g-am-797",
+      "title": "G · AM 双案三色",
+      "schemaVersion": 1,
+      "revision": 1,
+      "bytes": 131131,
+      "sha256": "76c242170b079bf4525b7fe3785e24e16800370ac05567b7ddb007eacadda919"
     }
   ]
 }
