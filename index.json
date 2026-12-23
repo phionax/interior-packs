@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "entries": [
     {
       "id": "g-demo",
@@ -16,6 +16,14 @@
       "revision": 1,
       "bytes": 131131,
       "sha256": "76c242170b079bf4525b7fe3785e24e16800370ac05567b7ddb007eacadda919"
+    },
+    {
+      "id": "g-kimi-dual-2x3",
+      "title": "双翼双公卫与套卫 · 三风格（Kimi 会话设计）",
+      "schemaVersion": 2,
+      "revision": 1,
+      "bytes": 88752,
+      "sha256": "643ff11302684c14a9a77649ada5c3a38fc37f32ac53b6f4aac4e8549ea48640"
     }
   ]
 }
